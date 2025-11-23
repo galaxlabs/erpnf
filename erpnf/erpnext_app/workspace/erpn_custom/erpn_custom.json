@@ -1,0 +1,45 @@
+{
+ "app": "ERPNF",
+ "charts": [],
+ "content": "[{\"id\":\"ByD9j0c0hS\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">ERPN Custom</span>\",\"col\":12}},{\"id\":\"tQlqqw5rew\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Invoice\",\"col\":3}}]",
+ "creation": "2025-11-23 16:31:29.225849",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "ds.mjunaid@gmail.ocm",
+ "hide_custom": 0,
+ "icon": "sticky-note",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "ERPN Custom",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2025-11-23 16:48:16.419609",
+ "modified_by": "ds.mjunaid@gmail.ocm",
+ "module": "ERPNext Customization App",
+ "name": "ERPN Custom",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "All"
+  }
+ ],
+ "sequence_id": 28.0,
+ "shortcuts": [
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Sales Invoice",
+   "link_to": "Sales Invoice",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "ERPN Custom",
+ "type": "Workspace"
+}

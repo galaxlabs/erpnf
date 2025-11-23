@@ -1,0 +1,34 @@
+{
+ "app": "erpnf",
+ "creation": "2025-11-23 16:28:50.568126",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_type": "App",
+ "idx": 0,
+ "label": "ERP Features",
+ "link_to": "ERPN Custom",
+ "link_type": "Workspace",
+ "modified": "2025-11-23 16:32:40.714233",
+ "modified_by": "Administrator",
+ "name": "ERP Features",
+ "owner": "Administrator",
+ "roles": [
+  {
+   "creation": "2025-11-23 16:28:50.568126",
+   "docstatus": 0,
+   "doctype": "Has Role",
+   "idx": 1,
+   "modified": "2025-11-23 16:32:40.714233",
+   "modified_by": "Administrator",
+   "name": "q3nkva5k80",
+   "owner": "Administrator",
+   "parent": "ERP Features",
+   "parentfield": "roles",
+   "parenttype": "Desktop Icon",
+   "role": "All"
+  }
+ ],
+ "sidebar": "ERPNext Features",
+ "standard": 1
+}
